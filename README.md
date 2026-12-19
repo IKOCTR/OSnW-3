@@ -27,6 +27,9 @@
   
   # 3. Конфигурация сети:
   <p> o	Настроил статический IP-адрес для виртуальной машины. </p>
+  <img width="70%" height="70%" alt="image" src="Лаба 3/lab3_7.png" />
+  <img width="70%" height="70%" alt="image" src="Лаба 3/lab3_14.png" />
+  <img width="70%" height="70%" alt="image" src="Лаба 3/lab3_9.png" />
   <p> o	Изучил файл /etc/network/interfaces и настроил параметры сети. </p>
   <p> o	Проверил сетевую конфигурацию с использованием команд <strong> ifconfig, ip, ping. </strong></p>
   
