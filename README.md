@@ -19,10 +19,11 @@
   <img width="70%" height="70%" alt="image" src="Лаба 3/lab3_5.png" />
   
   <p> o	Настройте ежедневный перезапуск Apache с использованием cron. </p>
-  <div display="flex">
+  <img width="70%" height="70%" alt="image" src="Лаба 3/lab3_6.png" />
+  <!-- <div display="flex">
     <img width="45%" height="45%" alt="image" src="Лаба 2/lab2_4.png" />
     <img width="45%" height="45%" alt="image" src="Лаба 2/lab2_5.png" />
-  </div>
+  </div> -->
   
   # 3. Конфигурация сети:
   <p> o	Настроил статический IP-адрес для виртуальной машины. </p>
