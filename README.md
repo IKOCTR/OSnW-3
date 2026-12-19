@@ -42,5 +42,4 @@
   <img width="70%" height="70%" alt="image" src="Лаба 3/lab3_11.png" />
   <p> [ss] - Делает то же самое, что и netstat </p>
   <img width="70%" height="70%" alt="image" src="Лаба 3/lab3_12.png" />
-  <img width="70%" height="70%" alt="image" src="Лаба 3/lab3_13.png" />
 </div>
