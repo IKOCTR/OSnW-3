@@ -6,7 +6,7 @@
   # 1. Управление пакетами:
   <p> o	Настроил файл /etc/apt/sources.list для использования официальных и зеркальных репозиториев Debian. </p>
   <p> o	Создал и запустил bash-скрипт, который устанавливает следующие пакеты: </p>
-  <p>vim, curl, net-tools, apache2</p>
+  <p><strong>vim, curl, net-tools, apache2</strong></p>
   <img width="70%" height="70%" alt="image" src="Лаба 2/lab2_3.png" />
 
   
