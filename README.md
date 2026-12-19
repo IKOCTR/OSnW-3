@@ -40,6 +40,7 @@
   <img width="70%" height="70%" alt="image" src="Лаба 3/lab3_10.png" />
   <p> [netstat] - Показывает активные сетевые подключения, открытые порты и программы, которые их слушают. </p>
   <img width="70%" height="70%" alt="image" src="Лаба 3/lab3_11.png" />
-  <p> [traceroute] - Это команда бла бла бла </p>
-  <img width="70%" height="70%" alt="image" src="Лаба 3/lab3_15.png" />
+  <p> [ss] - Делает то же самое, что и netstat </p>
+  <img width="70%" height="70%" alt="image" src="Лаба 3/lab3_12.png" />
+  <img width="70%" height="70%" alt="image" src="Лаба 3/lab3_13.png" />
 </div>
