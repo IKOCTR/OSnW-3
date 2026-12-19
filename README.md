@@ -16,6 +16,8 @@
   # 2. Работа с системными сервисами:
   <p> o	Настроил автозапуск Apache и SSH при старте системы. </p>
   <p> o	Использовал команды <strong> systemctl </strong> для включения, отключения и проверки статуса сервисов. </p>
+  <img width="70%" height="70%" alt="image" src="Лаба 3/lab3_5.png" />
+  
   <p> o	Настройте ежедневный перезапуск Apache с использованием cron. </p>
   <div display="flex">
     <img width="45%" height="45%" alt="image" src="Лаба 2/lab2_4.png" />
